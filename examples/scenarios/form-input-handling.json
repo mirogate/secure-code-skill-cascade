@@ -1,0 +1,11 @@
+{
+  "name": "Form input handling",
+  "task": "Review a public contact form that renders submitted message content into an admin dashboard.",
+  "expected_modules": [
+    "owasp-top10",
+    "cwe-top25",
+    "input-output",
+    "data-secrets",
+    "verification"
+  ]
+}

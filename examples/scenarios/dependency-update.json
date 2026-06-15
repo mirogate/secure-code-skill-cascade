@@ -1,0 +1,9 @@
+{
+  "name": "Dependency update",
+  "task": "Add a new Markdown rendering package and update the package lockfile.",
+  "expected_modules": [
+    "dependencies-supply-chain",
+    "input-output",
+    "verification"
+  ]
+}

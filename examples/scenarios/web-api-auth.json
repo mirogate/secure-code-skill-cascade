@@ -1,0 +1,11 @@
+{
+  "name": "Web API authorization change",
+  "task": "Patch an API endpoint so users can update only projects that belong to their organization.",
+  "expected_modules": [
+    "owasp-top10",
+    "asvs-baseline",
+    "cwe-top25",
+    "auth-session",
+    "verification"
+  ]
+}

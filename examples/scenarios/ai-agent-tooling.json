@@ -1,0 +1,10 @@
+{
+  "name": "AI-agent tooling workflow",
+  "task": "Review an agent workflow that reads web pages, summarizes issues, and can create GitHub comments.",
+  "expected_modules": [
+    "ai-agent-security",
+    "data-secrets",
+    "dependencies-supply-chain",
+    "verification"
+  ]
+}

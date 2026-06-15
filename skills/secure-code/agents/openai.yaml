@@ -1,0 +1,8 @@
+interface:
+  display_name: "Secure Code"
+  short_description: "Cascaded AI secure-coding checks"
+  brand_color: "#c9a45c"
+  default_prompt: "Use $secure-code to review this change for OWASP, CWE, auth, data, dependency, cloud, and AI-agent security risks."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,22 @@
+{
+  "name": "@mirogate/secure-code-skill-cascade",
+  "version": "0.1.0",
+  "description": "Cascaded secure-coding skills for AI agents: OWASP, CWE, auth, data, dependencies, cloud, and AI-agent security checks.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "compose": "node scripts/compose.mjs",
+    "test": "npm run validate && node --test"
+  },
+  "keywords": [
+    "security",
+    "appsec",
+    "owasp",
+    "cwe",
+    "codex-skills",
+    "ai-agents",
+    "secure-coding",
+    "mirogate"
+  ],
+  "license": "MIT"
+}

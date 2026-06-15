@@ -1,0 +1,11 @@
+{
+  "name": "Cloudflare Worker deploy",
+  "task": "Deploy a Cloudflare Worker form handler with Turnstile, rate limits, JSON responses, and production headers.",
+  "expected_modules": [
+    "owasp-top10",
+    "input-output",
+    "cloud-deploy",
+    "data-secrets",
+    "verification"
+  ]
+}
